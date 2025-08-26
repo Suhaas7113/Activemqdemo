@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: springjmsdemo
+
+  activemq:
+    broker-url: tcp://localhost:61616
+    user: admin
+    password: admin
+
+
+  # datasource:
+  #   url: jdbc:sqlserver://localhost:1433;databaseName=student;encrypt=true;trustServerCertificate=true
+  #   username: sa
+  #   password: Imaginnovate@123
+
+  # jpa:
+  #   show-sql: true
+  #   generate-ddl: true
+  #   hibernate: 
+  #     ddl-auto: update
+  #   properties:
+  #     hibernate: 
+  #       dialect: org.hibernate.dialect.SQLServerDialect
